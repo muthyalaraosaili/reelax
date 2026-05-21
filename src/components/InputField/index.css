@@ -1,0 +1,43 @@
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #526987;
+  text-transform: uppercase;
+}
+
+.input-field {
+  height: 52px;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  padding: 0 16px;
+  font-size: 16px;
+  outline: none;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.input-field:focus {
+  border-color: #2563eb;
+  background: white;
+}
+
+.input-field:disabled {
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.input-error {
+  border-color: #ff3b5f;
+  background: white;
+}
+
+.error-text {
+  color: #ff1744;
+  font-size: 14px;
+}

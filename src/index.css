@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7fb;
+  color: #0f172a;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.page-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 24px 40px;
+}
+
+.back-link {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 24px;
+}
+
+.right-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.total-card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 14px;
+  color: #64748b;
+}
+
+.final-total {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 16px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.final-total strong {
+  color: #2563eb;
+  font-size: 24px;
+}
+
+.payment-btn {
+  width: 100%;
+  height: 46px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.discount span,
+.discount strong {
+  color: #10b981;
+}

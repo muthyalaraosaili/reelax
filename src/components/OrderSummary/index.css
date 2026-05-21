@@ -1,0 +1,63 @@
+.order-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+}
+
+.order-card h2 {
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.plan-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.selected-plan {
+  background: #eef4ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.plan-box h3 {
+  font-size: 24px;
+  margin: 14px 0;
+}
+
+.plan-box p {
+  color: #64748b;
+}
+
+.price {
+  text-align: right;
+}
+
+.price strong {
+  font-size: 30px;
+}
+
+.price span {
+  display: block;
+  color: #64748b;
+}
+
+.growth-btn {
+  width: 100%;
+  height: 48px;
+  margin-top: 18px;
+  border-radius: 10px;
+  border: 1px solid #2563eb;
+  background: white;
+  color: #2563eb;
+  font-weight: 800;
+}

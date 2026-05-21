@@ -1,0 +1,81 @@
+.billing-card {
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+}
+
+.billing-card h1 {
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.billing-title {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.billing-title h2 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.billing-title p {
+  color: #7c8aa5;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px 24px;
+}
+
+.select-field {
+  height: 52px;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  padding: 0 16px;
+  background: #f8fafc;
+  font-size: 16px;
+  outline: none;
+}
+
+.form-actions {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.cancel-btn,
+.save-btn {
+  height: 44px;
+  padding: 0 26px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  border: 1px solid #e2e8f0;
+  background: white;
+}
+
+.save-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-card {
+    padding: 20px;
+  }
+}
